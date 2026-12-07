@@ -4,6 +4,10 @@ export function tourWhatsAppUrl(name: string) {
   const message = `Ol�, RS Turismo! Gostaria de saber mais sobre ${name} e Comprar com Desconto e disponibilidade.`;
   return `https://wa.me/5554991184096?text=${encodeURIComponent(message)}`;
 }
+export function ticketWhatsAppUrl(name: string) {
+  const message = `Ola! Tenho interesse no ingresso para ${name}. Poderia me informar valores, disponibilidade e como comprar?`;
+  return `https://wa.me/5554991184096?text=${encodeURIComponent(message)}`;
+}
 export const tourSummaries: Record<string, string> = {
   'transfer-grande-desfile-natal': 'Translado para o espet�culo do Natal Luz no Expogramado.',
   'transfer-nativitaten': 'Translado para o espet�culo do Natal Luz no Serra Park.',

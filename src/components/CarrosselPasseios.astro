@@ -1,5 +1,9 @@
 ---
 // Dados dos INGRESSOS OFICIAIS (parceiros)
+function ticketWhatsAppUrl(name: string) {
+  const message = `Ola! Tenho interesse no ingresso para ${name}. Poderia me informar valores, disponibilidade e como comprar?`;
+  return `https://wa.me/5554991184096?text=${encodeURIComponent(message)}`;
+}
 const passeios = [
   {
     id: 1,
@@ -180,13 +184,13 @@ const passeios = [
                 </div>
                 <div class="flex flex-col gap-2 mt-auto">
                   <a
-                    href={passeio.linkOficial}
+                    href={ticketWhatsAppUrl(passeio.titulo)}
                     target="_blank"
                     rel="noopener noreferrer"
                     class="w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3 px-4 rounded-xl transition-colors duration-200 block text-center text-base shadow-md"
                   >
                     <span class="flex items-center justify-center">
-                      RESERVE AGORA
+                      CONSULTAR PELO WHATSAPP
                     </span>
                   </a>
                   <a
@@ -246,6 +250,7 @@ const passeios = [
 </section>
 
 <script>
+  const ticketWhatsAppUrl = (name) => `https://wa.me/5554991184096?text=${encodeURIComponent('Ola! Tenho interesse no ingresso para ' + name + '. Poderia me informar valores, disponibilidade e como comprar?')}`;
   // Dados dos INGRESSOS OFICIAIS (busca JS dinamica)
   const passeiosData = [
     {
@@ -383,13 +388,13 @@ const passeios = [
             </div>
             <div class="flex flex-col gap-2 mt-auto">
               <a
-                href="\${passeio.linkOficial || '/'}"
+                href="\${ticketWhatsAppUrl(passeio.titulo)}"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3 px-4 rounded-xl transition-colors duration-200 block text-center text-base shadow-md"
               >
                 <span class="flex items-center justify-center">
-                  RESERVE AGORA
+                  CONSULTAR PELO WHATSAPP
                 </span>
               </a>
               <a

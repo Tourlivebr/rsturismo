@@ -50,7 +50,7 @@ const passeio = {
   valores: [],
 };
 
-const whatsappMessage = `Olá! Gostaria de mais informações sobre a ${passeio.titulo} - ${passeio.subtitulo}. Preenchido através do site RS Turismo.`;
+const whatsappMessage = `Ola! Tenho interesse no ingresso para ${passeio.titulo}. Poderia me informar valores, disponibilidade e como comprar?`;
 const whatsappUrl = `https://wa.me/5554991184096?text=${encodeURIComponent(whatsappMessage)}`;
 ---
 
@@ -159,12 +159,12 @@ const whatsappUrl = `https://wa.me/5554991184096?text=${encodeURIComponent(whats
           <div class="mb-8">
             <div class="grid md:grid-cols-2 gap-4">
               <a
-                href={passeio.linkOficial}
+                href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex items-center justify-center px-8 py-4 bg-primary-600 hover:bg-primary-700 text-white font-bold text-lg rounded-lg shadow-lg transition-all hover:shadow-xl transform hover:-translate-y-0.5"
               >
-                🎟️ Comprar ingresso oficial
+                🎟️ Consultar ingresso pelo WhatsApp
               </a>
               <a
                 href={whatsappUrl}
