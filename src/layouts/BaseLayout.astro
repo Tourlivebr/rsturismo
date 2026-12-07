@@ -142,6 +142,32 @@ const ogHeight =
         color: #ffffff;
       }
     </style>
+    <style is:global>
+      a[href*="wa.me"].inline-flex,
+      a[href*="wa.me"].w-full,
+      a[href*="wa.me"].about-contact,
+      a[href*="wa.me"].guide-trigger,
+      .form-reserva-root button[type="submit"] {
+        background-color: #25d366 !important;
+        border-color: #25d366 !important;
+        color: #fff !important;
+      }
+      a[href*="wa.me"].inline-flex:hover,
+      a[href*="wa.me"].w-full:hover,
+      a[href*="wa.me"].about-contact:hover,
+      a[href*="wa.me"].guide-trigger:hover,
+      .form-reserva-root button[type="submit"]:hover {
+        background-color: #1da851 !important;
+        border-color: #1da851 !important;
+      }
+      .whatsapp-button {
+        background-color: #25d366 !important;
+        color: #fff !important;
+      }
+      .whatsapp-button:hover {
+        background-color: #1da851 !important;
+      }
+    </style>
   </head>
   <body class="bg-white text-dark-800 font-sans antialiased">
     <slot />

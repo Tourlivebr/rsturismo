@@ -24,6 +24,10 @@
 .green-button,.gold-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 21px;border-radius:999px;font-size:14px;font-weight:500;transition:background .2s,transform .2s;min-height:44px}
 .stander-home .green-button{color:white;background:var(--forest);border:1px solid var(--forest)}
 .stander-home .green-button:hover{background:#303030;transform:translateY(-1px)}
+.stander-home .header-whatsapp,.stander-home .tours-catalog .product-button{background:#25d366;border-color:#25d366;color:#fff}
+.stander-home .header-whatsapp:hover,.stander-home .tours-catalog .product-button:hover{background:#1da851;border-color:#1da851}
+.stander-home .product-button{background:#25d366;border-color:#25d366;color:#fff}
+.stander-home .product-button:hover{background:#1da851;border-color:#1da851}
 .stander-home .gold-button{color:#111111;background:linear-gradient(110deg,#ffd43b,#d99b00);border:0}
 .stander-home .gold-button:hover{background:#ffdb80;transform:translateY(-1px)}
 .mobile-menu-toggle{display:none}
@@ -101,7 +105,8 @@
 .footer-links{display:grid;gap:9px;font-size:13px}
 .footer-main a:hover{color:#ffd43b}
 .footer-bottom{border-top:1px solid #ffffff18;margin-top:28px;padding-top:17px;color:#aeaeae;font-size:11px}
-body:has(.stander-home) .whatsapp-button{background:#111111;color:white;animation:none;width:52px;height:52px;padding:13px}
+body:has(.stander-home) .whatsapp-button{background:#25d366;color:white;animation:none;width:52px;height:52px;padding:13px}
+body:has(.stander-home) .whatsapp-button:hover{background:#1da851}
 
 @media(min-width:1600px){.home-hero{min-height:600px}
 }
