@@ -424,13 +424,13 @@ if (!passeio) {
 if (!tourDetailPagesEnabled) return Astro.redirect(tourWhatsAppUrl(passeio.titulo));
 
 const whatsappMessage = `Olá! Gostaria de mais informações sobre o ${passeio.titulo} - ${passeio.subtitulo}. Gostaria de consultar os valores e a disponibilidade.`;
-const whatsappUrl = `https://wa.me/5547984887630?text=${encodeURIComponent(whatsappMessage)}`;
+const whatsappUrl = `https://wa.me/5554991184096?text=${encodeURIComponent(whatsappMessage)}`;
 ---
 
 <BaseLayout 
-  title={`${passeio.titulo} - ${passeio.subtitulo} | Stander Turismo - Gramado e Canela`}
-  description={`${passeio.descricao} Com a Stander Turismo, sua experiência na Serra Gaúcha é garantida!`}
-  keywords={[passeio.titulo.toLowerCase(), 'passeios Gramado', 'passeios Canela', 'Stander Turismo', 'Serra Gaúcha']}
+  title={`${passeio.titulo} - ${passeio.subtitulo} | RS Turismo - Gramado e Canela`}
+  description={`${passeio.descricao} Com a RS Turismo, sua experiência na Serra Gaúcha é garantida!`}
+  keywords={[passeio.titulo.toLowerCase(), 'passeios Gramado', 'passeios Canela', 'RS Turismo', 'Serra Gaúcha']}
   image={passeio.galeria[0]}
 >
   <Header />

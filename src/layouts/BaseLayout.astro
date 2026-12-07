@@ -13,10 +13,10 @@ export interface Props {
 const {
   title,
   description,
-  image = '/images/logo_sander_p.jpeg',
+  image = '/images/logo_rsturismo.png',
   canonical,
   noindex = false,
-  keywords = ['Gramado', 'Canela', 'Serra Gaúcha', 'turismo', 'translado', 'passeios', 'ingressos', 'Stander Turismo'],
+  keywords = ['Gramado', 'Canela', 'Serra Gaúcha', 'turismo', 'translado', 'passeios', 'ingressos', 'RS Turismo'],
 } = Astro.props;
 
 // Criar URLs de forma segura
@@ -45,14 +45,14 @@ const ogHeight =
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="theme-color" content="#001D43" />
+    <meta name="theme-color" content="#063519" />
     <meta name="generator" content={Astro.generator} />
     
     <!-- SEO Meta Tags -->
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="keywords" content={keywords.join(', ')} />
-    <meta name="author" content="Stander Turismo" />
+    <meta name="author" content="RS Turismo" />
     <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
     <link rel="canonical" href={canonicalURL} />
     
@@ -61,7 +61,7 @@ const ogHeight =
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:site_name" content="Stander Turismo" />
+    <meta property="og:site_name" content="RS Turismo" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:locale:alternate" content="en_US" />
     <meta property="og:locale:alternate" content="es_ES" />
@@ -92,12 +92,12 @@ const ogHeight =
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "TravelAgency",
-      "name": "Stander Turismo",
+      "name": "RS Turismo",
       "alternateName": "Guia Turismo Serra Gaúcha",
       "description": description,
       "url": canonicalURL,
       "image": socialImage,
-      "telephone": "+5547984887630",
+      "telephone": "+5554991184096",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Gramado",
