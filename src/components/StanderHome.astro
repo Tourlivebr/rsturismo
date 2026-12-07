@@ -5,6 +5,7 @@ import CadasturBadge from './CadasturBadge.astro';
 import TravelFAQ from '../components/TravelFAQ.astro';
 import AboutUs from '../components/AboutUs.astro';
 import WhatsAppLeadForm from './WhatsAppLeadForm.astro';
+import Depoimentos from './Depoimentos.astro';
 import '../styles/home.css';
 import { ticketWhatsAppUrl, tourSummaries, tourWhatsAppUrl } from '../data/tour-contact';
 import TicketList from '../components/TicketList.astro';
@@ -94,6 +95,7 @@ const catalogCards = ticketsCatalog ? ingressos.map(ticket => ({
     <TicketList items={ingressos} preview />
    </div></section>
    <AboutUs />
+   <Depoimentos />
    <WhatsAppLeadForm rides={tours.map((tour) => tour.name)} />
    <TravelFAQ />
    </>}
