@@ -28,6 +28,8 @@
 .stander-home .header-whatsapp:hover,.stander-home .tours-catalog .product-button:hover{background:#1da851;border-color:#1da851}
 .stander-home .product-button{background:#25d366;border-color:#25d366;color:#fff}
 .stander-home .product-button:hover{background:#1da851;border-color:#1da851}
+.stander-home a.product-button[href*="wa.me"]{background:#25d366!important;border-color:#25d366!important;color:#fff!important}
+.stander-home a.product-button[href*="wa.me"]:hover{background:#1da851!important;border-color:#1da851!important}
 .stander-home .gold-button{color:#111111;background:linear-gradient(110deg,#ffd43b,#d99b00);border:0}
 .stander-home .gold-button:hover{background:#ffdb80;transform:translateY(-1px)}
 .mobile-menu-toggle{display:none}
