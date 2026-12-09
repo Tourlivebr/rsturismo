@@ -1,9 +1,5 @@
 ---
-import { readdirSync } from 'node:fs';
-const photos = readdirSync(new URL('../../public/images/quemsomos/', import.meta.url))
- .filter(name => /\.(jpe?g|png|webp|avif)$/i.test(name))
- .sort((a, b) => a.localeCompare(b, 'pt-BR', { numeric: true }))
- .map(name => `/images/quemsomos/${encodeURIComponent(name)}`);
+const photos: string[] = [];
 ---
 <section id="sobre" class="about-us" aria-labelledby="about-title">
  <div class="about-intro">

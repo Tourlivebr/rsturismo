@@ -10,13 +10,9 @@ import '../styles/home.css';
 import { ticketWhatsAppUrl, tourSummaries, tourWhatsAppUrl } from '../data/tour-contact';
 import TicketList from '../components/TicketList.astro';
 import { ingressos } from '../data/ingressos';
-import { readdirSync } from 'node:fs';
 const { catalog: toursCatalog = false, ticketsCatalog = false } = Astro.props;
 const catalog = toursCatalog || ticketsCatalog;
-const heroImages = ticketsCatalog ? ['/images/link_ingressos.jpg'] : catalog ? ['/images/hero/hero%20(3).jpeg'] : readdirSync(new URL('../../public/images/hero/', import.meta.url))
- .filter(name => /\.(jpe?g|png|webp|avif)$/i.test(name))
- .sort((a, b) => a.localeCompare(b, 'pt-BR', { numeric: true }))
- .map(name => `/images/hero/${encodeURIComponent(name)}`);
+const heroImages = ticketsCatalog ? ['/images/link_ingressos.jpg'] : catalog ? ['/images/hero/hero%20(3).jpeg'] : [];
 const wa = 'https://wa.me/5554991184096';
 const showDestinations = false;
 const destinations = [
