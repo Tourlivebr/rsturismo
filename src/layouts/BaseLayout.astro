@@ -20,7 +20,7 @@ const {
 } = Astro.props;
 
 // Criar URLs de forma segura
-const baseUrl = Astro.site?.toString() || 'https://Standerturismo.vercel.app/';
+const baseUrl = Astro.site?.toString() || 'https://rsturismogramado.vercel.app/';
 const canonicalURL = canonical || new URL(Astro.url.pathname, baseUrl).toString();
 const socialImage = new URL(image, baseUrl).toString();
 
@@ -76,8 +76,8 @@ const ogHeight =
     
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@Standerturismo" />
-    <meta name="twitter:creator" content="@Standerturismo" />
+    <meta name="twitter:site" content="@rsturismogramado" />
+    <meta name="twitter:creator" content="@rsturismogramado" />
     <meta name="twitter:url" content={canonicalURL} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
@@ -127,8 +127,8 @@ const ogHeight =
       ],
       "priceRange": "R$",
       "sameAs": [
-        "https://www.instagram.com/Standerturismo//",
-        "https://www.facebook.com/Standerturismo"
+        "https://www.instagram.com/rsturismogramado//",
+        "https://www.facebook.com/rsturismogramado"
       ]
     })} />
 
