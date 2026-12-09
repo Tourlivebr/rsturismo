@@ -5,5 +5,5 @@ import tailwind from '@astrojs/tailwind';
 // https://astro.build/config
 export default defineConfig({
   integrations: [tailwind()],
-  site: 'https://rsturismogramado.vercel.app',
+  site: 'https://rsturismo.vercel.app',
 });

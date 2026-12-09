@@ -20,7 +20,7 @@ const {
 } = Astro.props;
 
 // Criar URLs de forma segura
-const baseUrl = Astro.site?.toString() || 'https://rsturismogramado.vercel.app/';
+const baseUrl = Astro.site?.toString() || 'https://rsturismo.vercel.app/';
 const canonicalURL = canonical || new URL(Astro.url.pathname, baseUrl).toString();
 const socialImage = new URL(image, baseUrl).toString();
 
