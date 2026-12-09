@@ -302,3 +302,7 @@ html:has(.rs-turismo-home){scroll-behavior:auto}
 
 /* Transfers de Natal. */
 .transfer-ticket-note{font-size:11px;line-height:1.4;color:var(--deep);background:#fff0c2;border-radius:999px;padding:4px 9px;align-self:flex-start}
+
+
+body:has(.hero-video-frame) .hero-video-frame iframe{filter:brightness(1.25) saturate(1.12)}
+body:has(.hero-video-frame) .home-hero:after{background:linear-gradient(90deg,#050505a6 0%,#05050566 32%,#0505051f 60%,transparent 82%),linear-gradient(0deg,#05050538,transparent 42%)}
