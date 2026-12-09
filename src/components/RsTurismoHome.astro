@@ -49,7 +49,7 @@ const catalogCards = ticketsCatalog ? ingressos.map(ticket => ({
  detail: '', href: ticketWhatsAppUrl(ticket.titulo), summary: ticket.subtitulo,
 })) : tours.map(tour => ({...tour, summary: tourSummaries[tour.href.split('/').pop()!]}));
 ---
-<BaseLayout title={ticketsCatalog ? "Ingressos e Atrações | RS Turismo" : catalog ? "Passeios | RS Turismo" : "RS Turismo | Experiências inesquecíveis na Serra Gaúcha"} description="Viva o melhor de Gramado, Canela e da Serra Gaúcha. Passeios, ingressos e roteiros personalizados com a RS Turismo." image="/images/logo_rsturismo.png">
+<BaseLayout title={ticketsCatalog ? "Ingressos e Atrações | RS Turismo" : catalog ? "Passeios | RS Turismo" : "RS Turismo | Experiências inesquecíveis na Serra Gaúcha"} description="Planeje sua viagem a Gramado e Canela com a RS Turismo. Encontre passeios, ingressos e translados na Serra Gaúcha com atendimento local e personalizado." image="/images/og-default-1200x630.jpg">
  <div class="rs-turismo-home">
   <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
